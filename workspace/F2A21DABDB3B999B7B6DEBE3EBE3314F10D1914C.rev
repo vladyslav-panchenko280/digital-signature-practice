@@ -1,0 +1,37 @@
+This is a revocation certificate for the OpenPGP key:
+
+pub   rsa4096 2026-02-17 [S] [expires: 2027-02-17]
+      F2A21DABDB3B999B7B6DEBE3EBE3314F10D1914C
+uid          vlad-key2 (Hello world!) <vladtest0083@gmail.com>
+
+A revocation certificate is a kind of "kill switch" to publicly
+declare that a key shall not anymore be used.  It is not possible
+to retract such a revocation certificate once it has been published.
+
+Use it to revoke this key in case of a compromise or loss of
+the secret key.  However, if the secret key is still accessible,
+it is better to generate a new revocation certificate and give
+a reason for the revocation.  For details see the description of
+of the gpg command "--generate-revocation" in the GnuPG manual.
+
+To avoid an accidental use of this file, a colon has been inserted
+before the 5 dashes below.  Remove this colon with a text editor
+before importing and publishing this revocation certificate.
+
+:-----BEGIN PGP PUBLIC KEY BLOCK-----
+Comment: This is a revocation certificate
+
+iQI2BCABCAAgFiEE8qIdq9s7mZt7bevj6+MxTxDRkUwFAmmUhggCHQAACgkQ6+Mx
+TxDRkUwxrA//dwLBVs2gBuNJ40/YGXQyw38cPzTAGht6yzufmMuvxvsOv0O2I+zI
+JcMHvz1WWylXUg5fgyn11dsDi7xoiMe38s1ZgbaNZRyiUch4rcbNqudI6WSjaLQR
+M8Ob0V4GYmL+4TXjbrEws6836nI4cr+zVpQM30taonsrTiAdmcefu5CuOH7XovYR
+FQwwRHhCJKrSg7FCyZu0w0yQ4TtP+JvJSYTBDN4NQSaF24eKF0G52g6JIHtVRpWz
+z5gehCE7gPHtO0W+sSCW+H8s0MdzR+S4jkxMA64Q5xhswT/cgyRc0VVni1gbevEZ
+vI1vBfO+SfkU+Jdq5yj39kg11KSPWjYRsQe7I4t6kvfdAt00yaAbKpmnErNiZaok
+r9jDV2FISomH0XOL8dpu0Pz7F7/U/VHu4BSfaS6/MtI9mtlo0MDm3RWv5NvAqNaD
+p28MXG8QbhMjrr8SFlyPtxfaQNKWG3SdF6572+tNi2x6O9X706CxyRBQZRMv+IVS
+VeMKAJsgIbfFDjePApbbzjbEzjcJzZj079kKfdgkWxgPunaS0UddfqpsJzRqe5m9
+vFGWkiN3lFyjVTYfBnLZKtXwtxKSryhN/h3K6smSDLkzXDivDu66C7Nq/PhnHRAg
+qbiLyKktctPdVRjUcfG8gwzME5w+2k4yb4w44cgiut1enDSPY8qxfeU=
+=ZKNP
+-----END PGP PUBLIC KEY BLOCK-----
